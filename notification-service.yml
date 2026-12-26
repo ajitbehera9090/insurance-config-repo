@@ -20,7 +20,7 @@ spring:
     host: smtp.gmail.com
     port: 587
     username: uttarayababua@gmail.com
-    password: otcj cvax dlar rwxt
+    password: otcjcvaxdlarrwxt
     properties:
       mail:
         smtp:
